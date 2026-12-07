@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adilkhan Kaldybekov — Robotics &amp; AI Engineering Portfolio</title>
+    <meta
+      name="description"
+      content="Personal engineering portfolio of Adilkhan Kaldybekov (ravonek) — Robotics &amp; Mechatronics undergraduate at KBTU and AI Implementation Specialist at AVC Group. Featured work in ROS 2, NVIDIA Isaac Sim, autonomous manipulation, computer vision, and embedded robotics."
+    />
+    <meta name="author" content="Adilkhan Kaldybekov" />
+    <meta name="theme-color" content="#060A12" />
+    <link rel="canonical" href="https://ravonek.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Adilkhan Kaldybekov — Robotics &amp; AI" />
+    <meta property="og:title" content="Adilkhan Kaldybekov — Robotics &amp; AI Engineering Portfolio" />
+    <meta
+      property="og:description"
+      content="Building intelligent robotic systems across ROS 2, NVIDIA Isaac Sim, computer vision, reinforcement learning, and physical hardware integration."
+    />
+    <meta property="og:url" content="https://ravonek.github.io/" />
+    <meta property="og:image" content="https://ravonek.github.io/og-image.png" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Adilkhan Kaldybekov — Robotics &amp; AI Engineering Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Robotics &amp; Mechatronics student at KBTU developing autonomous robotic systems with ROS 2, NVIDIA Isaac Sim, PyTorch, and embedded hardware."
+    />
+    <meta name="twitter:image" content="https://ravonek.github.io/og-image.png" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent flash of incorrect theme; dark is default -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ravonek-theme');
+          var theme = saved === 'light' ? 'light' : 'dark';
+          var root = document.documentElement;
+          root.classList.toggle('dark', theme === 'dark');
+          root.classList.toggle('light', theme === 'light');
+          root.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#060A12' : '#F8FAFC');
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Adilkhan Kaldybekov",
+        "alternateName": "ravonek",
+        "url": "https://ravonek.github.io/",
+        "image": "https://ravonek.github.io/images/adilkhan-portrait.jpg",
+        "email": "mailto:adilhankaldybekov15@gmail.com",
+        "sameAs": [
+          "https://github.com/ravonek",
+          "https://www.linkedin.com/in/adilkhan-kaldybekov-3a3215307",
+          "https://t.me/ravonek"
+        ],
+        "jobTitle": "AI Implementation Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "AVC Group"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Kazakh-British Technical University"
+        },
+        "knowsAbout": [
+          "Robotics Engineering",
+          "Artificial Intelligence",
+          "ROS 2",
+          "NVIDIA Isaac Sim",
+          "Reinforcement Learning",
+          "Computer Vision",
+          "Autonomous Robotic Systems"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
