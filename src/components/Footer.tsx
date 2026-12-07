@@ -122,9 +122,6 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-[var(--border-subtle)] pt-6 text-xs text-[var(--text-muted)] sm:flex-row sm:items-center">
           <p>&copy; 2026 {PROFILE.fullName}. All rights reserved.</p>
-          <p className="font-mono-tech">
-            Built with React, TypeScript, Vite &amp; Tailwind CSS · Deployed on GitHub Pages
-          </p>
         </div>
       </div>
     </footer>
